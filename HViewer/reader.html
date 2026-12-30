@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HViewer</title>
+  <link rel="icon" href="icon32.png">
+  <link rel="stylesheet" href="reader.css">
+  <script defer src="reader.js"></script>
+</head>
+<body>
+  <header>
+    <nav aria-label="Reader controls">
+      <strong class="brand"><span aria-hidden="true">H</span> HViewer</strong>
+      <div id="sizes" hidden>
+        <button id="smaller" aria-label="Decrease text size" title="Decrease text size">A−</button>
+        <button id="larger" aria-label="Increase text size" title="Increase text size">A+</button>
+      </div>
+      <a id="original" hidden>Original article ↗</a>
+    </nav>
+    <progress aria-label="Reading progress" value="0" max="1"></progress>
+  </header>
+  <main>
+    <div id="status" role="status">Loading article…</div>
+    <article hidden>
+      <div id="publication"></div>
+      <h1></h1>
+      <div id="author"></div>
+      <div id="body"></div>
+    </article>
+  </main>
+</body>
+</html>

@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "HViewer",
+  "version": "1.0.0",
+  "description": "Open article text and media already loaded in the current tab in a separate reader.",
+  "icons": {
+    "16": "icon16.png",
+    "32": "icon32.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "action": {
+    "default_title": "Open this article in HViewer"
+  },
+  "background": {
+    "service_worker": "open.js"
+  },
+  "permissions": ["activeTab", "scripting"]
+}
